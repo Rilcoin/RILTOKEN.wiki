@@ -18,8 +18,8 @@ Use of Rilcoin is not limited to the decentralized Asset Management System only,
 Investors who are going to participate in Rilcoin ICO will be rewarded with RIL tokens. Currently, there are 35 Million of RIL tokens for this particular level of the project. Each token costs $1. Pre-sale starts from 1st November 2017. 
 * Special 30% Bonus in Pre-sale.  - 15 Days - 5 Million tokens for Sale 
 * Phase 1  - 25% Bonus - 30 Days  - 10 Million tokens for Sale
-* Phase 2  - 25% Bonus - 30 Days  - 10 Million tokens for Sale
-* Phase 3  - 25% Bonus - 30 Days  - 10 Million tokens for Sale
+* Phase 2  - 15% Bonus - 30 Days  - 10 Million tokens for Sale
+* Phase 3  - 10% Bonus - 30 Days  - 10 Million tokens for Sale
 
 RIL tokens would represent Rilcoin shares as well as offer investors to purchase services at a more beneficial value in comparison to other cryptocurrencies. All of the investors will also be allowed to own a specific part of the dividends too.
 
